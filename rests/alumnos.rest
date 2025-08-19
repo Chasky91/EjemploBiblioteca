@@ -10,8 +10,8 @@ POST http://localhost:5000/alumnos
 content-type: application/json
 
 {
-      "nombre": "Jose Maria",
-      "apellido": "Estoessel",
+      "nombre": "Ramon",
+      "apellido": "Urquiza",
       "curso": "1° 1ra"
     }
 

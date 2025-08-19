@@ -1,0 +1,32 @@
+##herramienta de desarrollo
+##Crear un cliente especifico
+GET http://localhost:5000/alumnos/
+
+####
+GET http://localhost:5000/alumnos/2
+
+###
+POST http://localhost:5000/alumnos
+content-type: application/json
+
+{
+      "nombre": "Jose Maria",
+      "apellido": "Estoessel",
+      "curso": "1° 1ra"
+    }
+
+###
+PUT http://localhost:5000/alumnos/49963852
+content-type: application/json
+
+{
+    "nombre": "Ramon",
+    "apellido": "Lopez",
+    "gmail": "Ramon.lopez@gmail.com"
+    //"id_curso": 0,
+  
+}
+
+###
+DELETE http://localhost:5000/alumnos/2
+
